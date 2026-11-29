@@ -23,7 +23,7 @@
     "husky": "9.1.7",
     "is-ci": "4.1.0",
     "lint-staged": "17.6.3",
-    "renovate": "44.257.9"
+    "renovate": "44.264.1"
   },
   "lint-staged": {
     "*.json": "biome format --write"
